@@ -1,0 +1,150 @@
+.dashboard-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.risk-indicator {
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.risk-indicator h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.risk-indicator p {
+  margin: 5px 0 0 0;
+  opacity: 0.9;
+}
+
+.scores-section,
+.angles-section,
+.recommendations-section,
+.session-stats {
+  margin-bottom: 20px;
+}
+
+.scores-section h3,
+.angles-section h3,
+.recommendations-section h3,
+.session-stats h3 {
+  color: #374151;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.score-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.score-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.score-label {
+  flex: 0 0 80px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.score-bar {
+  flex: 1;
+  height: 20px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.score-value {
+  flex: 0 0 40px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.angles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.angle-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f9fafb;
+  border-radius: 6px;
+}
+
+.angle-label {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.angle-value {
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.recommendations-list {
+  list-style: none;
+  padding: 0;
+}
+
+.recommendations-list li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  border-radius: 4px;
+  color: #92400e;
+}
+
+.no-recommendations {
+  padding: 10px;
+  background: #d1fae5;
+  border-left: 4px solid #10b981;
+  border-radius: 4px;
+  color: #065f46;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 10px;
+  background: #f9fafb;
+  border-radius: 6px;
+}
+
+.stat-label {
+  display: block;
+  color: #6b7280;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+}
